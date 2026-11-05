@@ -1,7 +1,7 @@
 const vagasList = [
     {
         id: 1,
-        empresa:"Tech Soluitons",
+        empresa:"Tech Solutions",
         cargo: "Desenvolvedor Back-end",
         salario: "R$ 5.000,00",
         modelo: "Estágio",
