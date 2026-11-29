@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.vaga_container {
+    min-height: 100vh;
+    width: 100%;
+    padding: 48px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #F8FAFC;
+    color: #F8FAFC;
+}
+
+/* Card principal (estiliza os filhos diretos da estrutura atual) */
+.vaga_container>* {
+    width: 100%;
+    max-width: 760px;
+}
+
+/* Cabeçalho da página */
+.vaga_container h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #F8FAFC;
+    letter-spacing: -0.02em;
+    background: #101C32;
+    border: 1px solid #293851;
+    border-bottom: none;
+    border-radius: 18px 18px 0 0;
+    padding: 36px 40px 8px 40px;
+}
+
+.paragrafo1 {
+    font-size: 15px;
+    color: #A7B2C5;
+    padding: 0 40px 24px 0px;
+    font-size: 15px;
+    color: #A7B2C5;
+    background: #101C32;
+    border-left: 1px solid #293851;
+    border-right: 1px solid #293851;
+    padding: 0 40px 24px 40px;
+}
+
+/* Cargo e empresa */
+.vaga_container h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #F8FAFC;
+    background: #101C32;
+    border-left: 1px solid #293851;
+    border-right: 1px solid #293851;
+    padding: 28px 40px 6px 40px;
+}
+
+.vaga_container h4 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #60A5FA;
+    background: #101C32;
+    border-left: 1px solid #293851;
+    border-right: 1px solid #293851;
+    padding: 0 40px 20px 40px;
+}
+
+.paragrafo2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    background: #101C32;
+    border-left: 1px solid #293851;
+    border-right: 1px solid #293851;
+    border-bottom: 1px solid #293851;
+    border-radius: 0 0 18px 18px;
+    padding: 0 40px 28px 40px;
+}
+
+.paragrafo2 p {
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    color: #E2E8F0;
+    background: #0B1730;
+    border: 1px solid #293851;
+    border-radius: 50px;
+    padding: 8px 16px;
+    margin: 0;
+}
+
+div .azul{
+    color: #3B82F6;
+    border-color: rgba(59, 130, 246, 0.45);
+    background: rgba(37, 99, 235, 0.12);
+    font-weight: 600;
+}

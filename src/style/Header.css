@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items:baseline;
+}
+
+.header a{
+    display: inline-block;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0B1730;
+    padding: 12px 20px; 
+    margin: 10px 5px 0 5px;
+    border-radius: 8px;
+    transition: background-color 0.25s ease-out, color 0.25s ease-out;  
+}
+
+.header a:hover {
+    color: #F8FAFC;
+    background-color: #101C32;
+}

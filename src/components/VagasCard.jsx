@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import '../style/Vagas.css'
 
 function VagasCard({
     id,
@@ -7,22 +8,24 @@ function VagasCard({
     salario,
     modelo,
     area,
+    estado,
     publicada,
 }) {
     return (
         <div className="card">
             <div className="card__avatar">
-                
+
             </div>
             <div className="card__text">
                 <p>{empresa}</p>
                 <h3 className="card__title">{cargo}</h3>
                 <span className="card__badge">{salario}</span>
                 <span className="card__badge">{modelo}</span>
+                <span className="card__badge">{estado}</span>
                 <span className="card__badge">{area}</span>
             </div>
             <div className="card__actions">
-                <span>2h</span>
+                <span className="card__badge">{publicada}</span>
                 <Link to={`/vaga/${id}`}>Candidatar-se</Link>
             </div>
         </div>

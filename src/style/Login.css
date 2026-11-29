@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login_pagina {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    padding: 60px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 11, 26, 0.35),
+            rgba(5, 11, 26, 0.65)
+        ),
+        url("../assets/a_dark_sleek_modern_abstract_tech_background_sce.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* LADO DIREITO */
+
+.login_container {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* CARD */
+
+.login_card {
+    width: 100%;
+    padding: 45px 38px;
+
+    background: rgba(16, 28, 50, 0.82);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 20px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* CABEÇALHO */
+
+.login_header {
+    margin-bottom: 35px;
+}
+
+.login_header h3 {
+    color: #F8FAFC;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.login_header p {
+    color: #A7B2C5;
+    font-size: 15px;
+}
+
+/* CAMPOS */
+
+.input_grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+.input_grupo input {
+    height: 52px;
+    padding: 0 16px;
+
+    background: rgba(5, 11, 26, 0.65);
+    border: 1px solid #293851;
+    border-radius: 10px;
+
+    color: #F8FAFC;
+    font-size: 15px;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input_grupo input::placeholder {
+    color: #718096;
+}
+
+.input_grupo input:focus {
+    border-color: #8A2BE2;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Wrapper relativo apenas para ancorar o ícone dentro da área do input */
+.input_icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Ícone posicionado dentro da caixa do input, à esquerda do placeholder */
+.input_icone_svg {
+    position: absolute;
+    left: 16px;
+    color: #718096;
+    pointer-events: none; /* Clique passa direto para o input */
+    transition: color 0.3s ease;
+}
+
+/* O input ocupa 100% e ganha padding-left para afastar o placeholder do ícone */
+.input_icon input {
+    width: 100%;
+    height: 52px;
+    padding: 0 16px 0 44px; /* 44px à esquerda abre espaço para o ícone */
+
+    background: rgba(5, 11, 26, 0.65);
+    border: 1px solid #293851;
+    border-radius: 10px;
+
+    color: #F8FAFC;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input_icon input::placeholder {
+    color: #718096;
+}
+
+/* Foco direto no input */
+.input_icon input:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Muda a cor do ícone quando o input irmão recebe foco */
+.input_icon input:focus ~ .input_icone_svg,
+.input_icon:focus-within .input_icone_svg {
+    color: #3B82F6;
+}
+
+
+
+/* BOTÃO */
+
+.login_botao {
+    width: 100%;
+    height: 52px;
+    margin-top: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #3B82F6,
+        #1D4ED8
+    );
+
+    border: none;
+    border-radius: 10px;
+
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login_botao:hover {
+    box-shadow: 0 8px 15px rgba(37, 99, 235, 0.35);
+}
+
+/* CADASTRO */
+
+.destaque{
+    text-align: center;
+    color: #A7B2C5;
+    font-size: 14px;
+    margin-top: 28px;
+    Display: flex;
+    align-items: center; /* Centraliza a linha verticalmente com o texto */
+    gap: 8px; /* Espaço entre o texto e o início da linha */
+}
+
+.destaque::before {
+  content: "";
+  flex: 1; /* Faz a linha esticar até o final do espaço disponível */
+  border-bottom: 1px solid  #A7B2C5; /* Use 'solid' para linha contínua ou 'dotted' para pontilhada */
+}
+
+.destaque::after {
+  content: "";
+  flex: 1; /* Faz a linha esticar até o final do espaço disponível */
+  border-bottom: 1px solid  #A7B2C5; /* Use 'solid' para linha contínua ou 'dotted' para pontilhada */
+}
+
+.alinhar{
+    text-align: center;
+    color: #A7B2C5;
+    font-size: 14px;
+    margin-top: 28px;
+}
+
+.alinhar a {
+    color: #60A5FA;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.alinhar a:hover {
+    color: #93C5FD;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .login_page {
+    justify-content: center;
+    padding: 30px 20px;
+    }
+
+    .login_presentation {
+        display: none;
+    }
+
+    .login_container {
+        max-width: 430px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login_card {
+        padding: 35px 24px;
+    }
+
+    .login_header h2 {
+        font-size: 28px;
+    }
+}
