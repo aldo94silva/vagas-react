@@ -41,7 +41,7 @@ function Vagas() {
 
         const bateLocalizacao =
             localizacoesSelecionadas.length === 0 ||
-            localizacoesSelecionadas.includes(vaga.localizacao);
+            localizacoesSelecionadas.includes(vaga.estado);
 
         return bateTipo && bateArea && bateLocalizacao;
     });
@@ -51,7 +51,7 @@ function Vagas() {
             <main>
                 <div className="conteudo__header">
                     <h2>Últimas vagas</h2>
-                    {/* (b) Contador acompanha o filtro */}
+                    { }
                     <span>
                         {vagasFiltradas.length}{" "}
                         {vagasFiltradas.length === 1 ? "vaga" : "vagas"} - atualizado agora
@@ -83,7 +83,7 @@ function Vagas() {
             <aside>
                 <div className="conteudo__header">
                     <h3>Filtros</h3>
-                    {/* (d) Limpa todos os filtros */}
+                    { }
                     <a href="#limpar" onClick={limparFiltros}>
                         limpar
                     </a>
@@ -131,23 +131,23 @@ function Vagas() {
 
                 <div className="conteudo__filter">
                     <p>Localização</p>
-                    {LOCALIZACOES_VAGA.map((local, index) => {
+                    {LOCALIZACOES_VAGA.map((estado, index) => {
                         const idInput = `ck-local-${index}`;
                         return (
-                            <label key={local} htmlFor={idInput}>
+                            <label key={estado} htmlFor={idInput}>
                                 <input
                                     type="checkbox"
                                     id={idInput}
-                                    checked={localizacoesSelecionadas.includes(local)}
+                                    checked={localizacoesSelecionadas.includes(estado)}
                                     onChange={() =>
                                         toggleItem(
-                                            local,
+                                            estado,
                                             localizacoesSelecionadas,
                                             setLocalizacoesSelecionadas
                                         )
                                     }
                                 />{" "}
-                                {local}
+                                {estado}
                             </label>
                         );
                     })}

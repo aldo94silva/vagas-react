@@ -3,6 +3,7 @@ import vagasList from "../data/vagas.js";
 import "../style/Detalhe.css";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
+import { useState } from "react";
 
 function VagaDetalhe() {
     const { id } = useParams();
@@ -21,13 +22,18 @@ function VagaDetalhe() {
     }
 
     const vagaSelecionada = vagasLoop[0];
+    const [candidatou, setCandidatou] = useState(false);
+
+    function handleCandidatar() {
+        setCandidatou(true);
+    }
 
     return (
         <div className="pagina_detalhe_wrapper">
             <Header />
 
             <main className="vaga_container">
-                <h1>Detalhes da Vaga {id}</h1>
+                <h1>Detalhes da Vaga</h1>
                 <p className="paragrafo1">Informações sobre a vaga selecionada</p>
                 <h3>{vagaSelecionada.cargo}</h3>
                 <h4>{vagaSelecionada.empresa}</h4>
@@ -37,8 +43,43 @@ function VagaDetalhe() {
                     <p>Estado:  {vagaSelecionada.estado}</p>
                     <p className="azul">Salário: R${vagaSelecionada.salario}</p>
                 </div>
+                <h3 className="descricao">
+                    Descrição da Vaga
+                    <p> {vagaSelecionada.descricao}</p>
+                </h3>
+                <h3 className="descricao">
+                    Requisitos
+                    <p> {vagaSelecionada.requisitos}</p>
+                </h3>
+                <h3 className="descricao1">
+                    Beneficios
+                    <p> {vagaSelecionada.beneficios}</p>
+                    <div className="teste">
+                        <button
+                            type="button"
+                            className={`btn-candidatar ${candidatou ? "candidatado" : ""}`}
+                            onClick={handleCandidatar}
+                        >
+                            {candidatou ? "Candidatura Enviada" : "Candidatar-se"}
+                        </button>
 
-                {/* Renderiza rotas filhas caso existam */}
+                        {candidatou && (
+                            <div className="confirmacao-box" role="status" aria-live="polite">
+                                <strong>Candidatura confirmada!</strong>
+                                <p>
+                                    Você se candidatou para{" "}
+                                    <strong>{vagaSelecionada.cargo}</strong> na{" "}
+                                    <strong>{vagaSelecionada.empresa}</strong>. Boa sorte no processo!
+                                </p>
+                            </div>
+                        )}
+                    </div>
+                </h3>
+
+                { }
+
+
+
                 <Outlet />
             </main>
 

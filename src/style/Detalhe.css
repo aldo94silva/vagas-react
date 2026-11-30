@@ -16,7 +16,6 @@
     color: #F8FAFC;
 }
 
-/* Card principal (estiliza os filhos diretos da estrutura atual) */
 .vaga_container>* {
     width: 100%;
     max-width: 760px;
@@ -47,7 +46,6 @@
     padding: 0 40px 24px 40px;
 }
 
-/* Cargo e empresa */
 .vaga_container h3 {
     font-size: 26px;
     font-weight: 700;
@@ -76,9 +74,7 @@
     background: #101C32;
     border-left: 1px solid #293851;
     border-right: 1px solid #293851;
-    border-bottom: 1px solid #293851;
-    border-radius: 0 0 18px 18px;
-    padding: 0 40px 28px 40px;
+    padding: 0 40px 0 40px;
 }
 
 .paragrafo2 p {
@@ -94,9 +90,77 @@
     margin: 0;
 }
 
-div .azul{
+div .azul {
     color: #3B82F6;
     border-color: rgba(59, 130, 246, 0.45);
     background: rgba(37, 99, 235, 0.12);
     font-weight: 600;
+}
+
+.descricao p, .descricao1 p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #E2E8F0;
+    background: #101C32;
+    padding-top: 8px;
+    padding-right: 10px;
+    font-weight: lighter;
+}
+
+.descricao1{
+    border-radius: 0 0 18px 18px;
+}
+
+.descricao1 .teste{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 25px 0 15px 0;
+    align-items: center;
+}
+
+.btn-candidatar {
+    width: 25%;
+    height: 52px;
+    margin-top: 10px;
+    background: blue;
+    border: none;
+    border-radius: 10px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-candidatar:hover {
+    box-shadow: 0 8px 15px rgba(37, 99, 235, 0.35);
+    background-color: #60A5FA;
+}
+
+.confirmacao-box {
+    width: 100%;
+    margin-top: 25px;
+    padding: 18px 22px;
+    border-radius: 14px;
+    border: 1px solid rgba(34, 197, 94, 0.45);
+    color: #F8FAFC;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.confirmacao-box strong {
+    font-size: 16px;
+    color: #4ADE80;
+}
+
+.confirmacao-box p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #E2E8F0;
+}
+
+.confirmacao-box p strong {
+    font-size: 14px;
+    color: #F8FAFC;
 }

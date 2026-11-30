@@ -11,11 +11,15 @@ function VagasCard({
     estado,
     publicada,
 }) {
+
+    const iniciais = empresa ? empresa.trim().slice(0, 2).toUpperCase() : "";
+
     return (
         <div className="card">
             <div className="card__avatar">
-
+                {iniciais}
             </div>
+
             <div className="card__text">
                 <p>{empresa}</p>
                 <h3 className="card__title">{cargo}</h3>
