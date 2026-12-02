@@ -18,7 +18,7 @@ function Home() {
         title="As melhores vagas en startups de tecnologia"
         subtitle="Encontre oportunidades reais em empresas curadas. Sem cadastro, sem barreiras"
       >
-        <button id="bt" className="btn cta">Publicar Vaga - $299</button>
+        
       </Hero>
 
       <div className="conteudo">

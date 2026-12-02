@@ -16,7 +16,6 @@ header,
 footer{
     display: flex;
     justify-content: space-between;
-
     padding: 16px 40px;
     background-color: #ffffff;
     border: 1px solid #e5e5e3;
@@ -59,7 +58,6 @@ footer{
 .conteudo{
     display: flex;
     flex-direction: row-reverse;
-
     padding: 20px 40px;
 }
 
