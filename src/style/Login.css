@@ -24,14 +24,10 @@
     background-repeat: no-repeat;
 }
 
-/* LADO DIREITO */
-
 .login_container {
     width: 100%;
     max-width: 450px;
 }
-
-/* CARD */
 
 .login_card {
     width: 100%;
@@ -46,8 +42,6 @@
 
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
 }
-
-/* CABEÇALHO */
 
 .login_header {
     margin-bottom: 35px;
@@ -64,7 +58,6 @@
     font-size: 15px;
 }
 
-/* CAMPOS */
 
 .input_grupo {
     display: flex;
@@ -96,7 +89,6 @@
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
 }
 
-/* Wrapper relativo apenas para ancorar o ícone dentro da área do input */
 .input_icon {
     position: relative;
     display: flex;
@@ -104,20 +96,18 @@
     width: 100%;
 }
 
-/* Ícone posicionado dentro da caixa do input, à esquerda do placeholder */
 .input_icone_svg {
     position: absolute;
     left: 16px;
     color: #718096;
-    pointer-events: none; /* Clique passa direto para o input */
+    pointer-events: none;
     transition: color 0.3s ease;
 }
 
-/* O input ocupa 100% e ganha padding-left para afastar o placeholder do ícone */
 .input_icon input {
     width: 100%;
     height: 52px;
-    padding: 0 16px 0 44px; /* 44px à esquerda abre espaço para o ícone */
+    padding: 0 16px 0 44px; 
 
     background: rgba(5, 11, 26, 0.65);
     border: 1px solid #293851;
@@ -133,13 +123,13 @@
     color: #718096;
 }
 
-/* Foco direto no input */
+
 .input_icon input:focus {
     border-color: #3B82F6;
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
 }
 
-/* Muda a cor do ícone quando o input irmão recebe foco */
+
 .input_icon input:focus ~ .input_icone_svg,
 .input_icon:focus-within .input_icone_svg {
     color: #3B82F6;
@@ -171,7 +161,6 @@
     box-shadow: 0 8px 15px rgba(37, 99, 235, 0.35);
 }
 
-/* CADASTRO */
 
 .destaque{
     text-align: center;
@@ -179,20 +168,20 @@
     font-size: 14px;
     margin-top: 28px;
     Display: flex;
-    align-items: center; /* Centraliza a linha verticalmente com o texto */
-    gap: 8px; /* Espaço entre o texto e o início da linha */
+    align-items: center;
+    gap: 8px;
 }
 
 .destaque::before {
   content: "";
-  flex: 1; /* Faz a linha esticar até o final do espaço disponível */
-  border-bottom: 1px solid  #A7B2C5; /* Use 'solid' para linha contínua ou 'dotted' para pontilhada */
+  flex: 1;
+  border-bottom: 1px solid  #A7B2C5;
 }
 
 .destaque::after {
   content: "";
-  flex: 1; /* Faz a linha esticar até o final do espaço disponível */
-  border-bottom: 1px solid  #A7B2C5; /* Use 'solid' para linha contínua ou 'dotted' para pontilhada */
+  flex: 1;
+  border-bottom: 1px solid  #A7B2C5;
 }
 
 .alinhar{

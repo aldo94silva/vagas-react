@@ -11,7 +11,11 @@ function Header() {
         
         <div className="header">
             <a href="">Entrar</a>
-            <button className="btn">Publicar Vaga - $299</button>
+            
+        <Link to="/publicar-vaga" id="bt" className="btn cta">
+
+          Publicar Vaga - $299
+        </Link>
         </div>
     </header>
     )

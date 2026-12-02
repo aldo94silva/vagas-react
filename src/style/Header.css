@@ -22,7 +22,12 @@
     transition: background-color 0.25s ease-out, color 0.25s ease-out;  
 }
 
+.header .btn{   
+    color: #F8FAFC;
+
+}
+
 .header a:hover {
     color: #F8FAFC;
-    background-color: #101C32;
+    background-color: #354666;
 }

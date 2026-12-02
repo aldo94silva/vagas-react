@@ -2,38 +2,37 @@ import { useState } from "react";
 
 function News() {
 
-  const [email, setemail] = useState('');
-  const [error] = useState('');
-  const [success] = useState('');
+  const [email, setEmail] = useState('');
+  const [error, setError] = useState('');
+  const [success, setSuccess] = useState('');
 
-  function handleOnClick(e) {
+  function handleSubmit(e) {
     e.preventDefault();
 
     if (!email.includes('@')) {
-      setError('Por favor, insira im email válido.');
-      setSuccess("");
+      setError('Por favor, insira um e-mail válido.');
+      setSuccess('');
       return;
-    } else {
-      setError("");
-      serSuccess('Obrigado por assinar nossa newsletter!');
-      setEmail("");
     }
 
+    setError('');
+    setSuccess('Obrigado por assinar nossa newsletter!');
+    setEmail('');
   }
 
   return (
-    <form>
+    
+    <form onSubmit={handleSubmit} noValidate>
       <input
         value={email}
-        onChange={(e) => setemail(e.target.value)}
+        onChange={(e) => setEmail(e.target.value)}
         className="form__input"
         type="email"
         placeholder="seu@email.com"
       />
 
-      <button
-        className="btn"
-        type="submit">Assinar
+      <button className="btn" type="submit">
+        Assinar
       </button>
 
       {error && <p style={{ color: 'red' }}>{error}</p>}
@@ -42,4 +41,5 @@ function News() {
     </form>
   )
 }
+
 export default News;

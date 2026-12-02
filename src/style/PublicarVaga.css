@@ -1,0 +1,104 @@
+
+.publicar-container {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 60px 20px;
+}
+
+.publicar-header {
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.publicar-header a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.publicar-header h1 {
+    margin-top: 30px;
+    font-size: 32px;
+    color: #111827;
+}
+
+.publicar-header p {
+    margin-top: 10px;
+    color: #6b7280;
+}
+
+.publicar-form {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    font-weight: 600;
+    color: #374151;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #2563eb;
+}
+
+.campo textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.campo-completo {
+    grid-column: span 2;
+}
+
+.btn-publicar {
+    grid-column: span 2;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-publicar:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+    .publicar-form {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    .campo-completo,
+    .btn-publicar {
+        grid-column: span 1;
+    }
+}

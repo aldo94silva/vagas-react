@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import '../App.css'
 import Depoimentos from '../components/Depoimentos'
 import Footer from '../components/Footer'
@@ -6,8 +7,6 @@ import Hero from '../components/Hero'
 import News from '../components/News'
 import Vagas from '../components/Vagas'
 
-
-
 function Home() {
 
   return (
@@ -15,10 +14,10 @@ function Home() {
       <Header />
 
       <Hero
-        title="As melhores vagas en startups de tecnologia"
+        title="As melhores vagas em startups de tecnologia"
         subtitle="Encontre oportunidades reais em empresas curadas. Sem cadastro, sem barreiras"
       >
-        <button id="bt" className="btn cta">Publicar Vaga - $299</button>
+      
       </Hero>
 
       <div className="conteudo">
@@ -34,15 +33,14 @@ function Home() {
 
       <Hero
         title="Quem já usa o OpenBoard"
-        subtitle="Depoimentos de recrutadores e candidadtos que já fecharam vaga por aqui."
+        subtitle="Depoimentos de recrutadores e candidatos que já fecharam vaga por aqui."
       >
-
         <Depoimentos />
       </Hero>
 
       <Footer />
 
-    </div >
+    </div>
   )
 }
 
