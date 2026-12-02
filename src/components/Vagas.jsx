@@ -19,6 +19,7 @@ function Vagas() {
     const [areasSelecionadas, setAreasSelecionadas] = useState([]);
     const [localizacoesSelecionadas, setLocalizacoesSelecionadas] = useState([]);
 
+    // Carrega as vagas fixas e as publicadas
     useEffect(() => {
 
         const vagasSalvas = JSON.parse(
