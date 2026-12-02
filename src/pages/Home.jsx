@@ -15,7 +15,7 @@ function Home() {
       <Header />
 
       <Hero
-        title="As melhores vagas en startups de tecnologia"
+        title="As melhores vagas em startups de tecnologia"
         subtitle="Encontre oportunidades reais em empresas curadas. Sem cadastro, sem barreiras"
       >
         
